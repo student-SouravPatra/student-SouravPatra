@@ -44,15 +44,17 @@ Built with React, Node.js, and Express, with optional MongoDB storage. [Explore 
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=student-SouravPatra&show_icons=true&theme=nord)
+[Browse public repositories](https://github.com/student-SouravPatra?tab=repositories) · [Explore merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Astudent-SouravPatra)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=student-SouravPatra&layout=compact&theme=nord)
+![GitHub contribution statistics](https://github-readme-stats.vercel.app/api?username=student-SouravPatra&show_icons=true&theme=nord)
 
-![](https://streak-stats.demolab.com?user=student-SouravPatra&theme=nord)
+![Most-used languages across public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=student-SouravPatra&layout=compact&theme=nord)
 
-![](https://github-profile-trophy.vercel.app/?username=student-SouravPatra&theme=nord&no-frame=true&no-bg=true)
+![GitHub contribution streak](https://streak-stats.demolab.com?user=student-SouravPatra&theme=nord)
 
-![](https://github-readme-activity-graph.vercel.app/graph?username=student-SouravPatra&theme=nord)
+![GitHub profile trophies](https://github-profile-trophy.vercel.app/?username=student-SouravPatra&theme=nord&no-frame=true&no-bg=true)
+
+![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=student-SouravPatra&theme=nord)
 
 ## GitHub badge guide
 
