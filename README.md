@@ -57,3 +57,21 @@ Code: https://github.com/student-SouravPatra/SouravPatra-demo
 ![](https://github-profile-trophy.vercel.app/?username=student-SouravPatra&theme=nord&no-frame=true&no-bg=true)
 
 ![](https://github-readme-activity-graph.vercel.app/graph?username=student-SouravPatra&theme=nord)
+
+## GitHub badge guide
+
+A visual reference to the 11 badges in the [community guide](https://github.com/tripti-gupta700/github-badges). GitHub lists my earned badges under [Achievements](https://github.com/student-SouravPatra?tab=achievements).
+
+| Badge | Name | Guide category |
+| --- | --- | --- |
+| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/quickdraw-default.png'> | Quickdraw | Earnable |
+| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/public-sponsor-default.png'> | Public Sponsor | Earnable |
+| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/pull-shark-default.png'> | Pull Shark | Earnable |
+| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/yolo-default.png'> | YOLO | Earnable |
+| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/galaxy-brain-default.png'> | Galaxy Brain | Earnable |
+| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/pair-extraordinaire-default.png'> | Pair Extraordinaire | Earnable |
+| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/starstruck-default.png'> | Starstruck | Earnable |
+| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/heart-on-your-sleeve-default.png'> | Heart On Your Sleeve | Listed in testing |
+| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/open-sourcerer-default.png'> | Open Sourcerer | Listed in testing |
+| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/arctic-code-vault-contributor-default.png'> | Arctic Code Vault Contributor | Historical award |
+| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/mars-2020-contributor-default.png'> | Mars 2020 Contributor | Historical award |
