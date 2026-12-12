@@ -23,19 +23,14 @@
 
 ## 👨‍💻 Who I Am
 
-```ts
-const sourav = {
-  title: "B.Tech CSE Student",
-  stack: {
-    frontend: ["HTML", "CSS", "JavaScript", "React"],
-    backend: ["Python", "Flask", "Node.js", "Express"],
-    databases: ["SQLite", "MongoDB"],
-    embedded: ["ESP32", "Arduino", "Blynk"],
-    tools: ["Git", "GitHub", "npm", "esbuild"],
-    testing: ["Python unittest", "API testing", "Keyboard accessibility testing"]
-  }
-};
-```
+I’m a B.Tech Computer Science and Engineering student at Adamas University. My skills include:
+
+- **Frontend** — HTML, CSS, JavaScript, React
+- **Backend** — Python, Flask, Node.js, Express
+- **Databases** — SQLite, MongoDB
+- **Embedded systems** — ESP32, Arduino, Blynk
+- **Development tools** — Git, GitHub, npm, esbuild
+- **Testing** — Python unittest, API testing, keyboard accessibility testing
 
 ## 🚀 Featured Project
 
