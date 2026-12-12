@@ -1,6 +1,12 @@
 # Hi there 👋 I'm Sourav Patra
 
-> **B.Tech CSE Student**
+**B.Tech CSE student at Adamas University.** I helped build Carefolio, our group healthcare project for patient records and remote monitoring.
+
+**Web development:** Python · JavaScript · React · HTML · CSS
+
+## 📫 Connect
+
+[LinkedIn](https://www.linkedin.com/in/souravpatra-aiml/) · [Portfolio](https://student-souravpatra.github.io/portfolio/) · [GitHub](https://github.com/student-SouravPatra) · [Personal email](mailto:patrasourav741@gmail.com) · [University email](mailto:sourav1.patra@stu.adamasuniversity.ac.in)
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Sourav%20Patra&fontAlign=50&fontAlignY=40&animation=twinkling&desc=B.Tech%20CSE%20Student&descAlignY=60" />
@@ -40,10 +46,6 @@ const sourav = {
 
 Code: https://github.com/student-SouravPatra/SouravPatra-demo
 
-## 🛠 Tech Stack
-
-> Add your actual technologies later for a more personalized profile.
-
 ## 📊 GitHub Stats
 
 ![](https://github-readme-stats.vercel.app/api?username=student-SouravPatra&show_icons=true&theme=nord)
@@ -55,11 +57,3 @@ Code: https://github.com/student-SouravPatra/SouravPatra-demo
 ![](https://github-profile-trophy.vercel.app/?username=student-SouravPatra&theme=nord&no-frame=true&no-bg=true)
 
 ![](https://github-readme-activity-graph.vercel.app/graph?username=student-SouravPatra&theme=nord)
-
-## 📫 Connect
-
-[LinkedIn](https://www.linkedin.com/in/souravpatra-aiml/) · [Portfolio](https://student-souravpatra.github.io/portfolio/) · [GitHub](https://github.com/student-SouravPatra) · [Personal email](mailto:patrasourav741@gmail.com) · [University email](mailto:sourav1.patra@stu.adamasuniversity.ac.in)
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer"/>
-</p>
