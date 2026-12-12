@@ -21,18 +21,15 @@
 <img src="https://img.shields.io/github/followers/student-SouravPatra?style=social" />
 </p>
 
-## 👨‍💻 Who I Am
+## What I build
 
-```ts
-const sourav = {
-  title: "B.Tech CSE Student",
-  stack: "Learning and expanding my development skills",
-  launchedProjects: ["SouravPatra-demo"],
-  certifications: [],
-  status: "Learning",
-  openTo: "Yes"
-}
-```
+I work on web applications and embedded systems. Two projects you can explore here:
+
+**AccessBridge · React and Express**  
+What happens when a keyboard user presses Tab and skips an entire menu? AccessBridge lets you reproduce the bug, try the fix, and record the retest. The issue keeps its history even if the fix fails. [Try the keyboard demo](https://accessbridge-ym8m.onrender.com/demo.html?route=/catalog&version=original) · [Read the code](https://github.com/student-SouravPatra/AccessBridge)
+
+**ESP32 Energy Monitor · Arduino and Blynk**  
+Our university team built a prototype to measure how much energy a lamp uses. We wrote two firmware versions so we could compare estimates from a fixed voltage with readings from a voltage sensor. [Compare the firmware](https://github.com/student-SouravPatra/esp32-energy-monitor#choose-a-sketch) · [See the prototype](https://github.com/student-SouravPatra/esp32-energy-monitor/blob/main/docs/gallery.md)
 
 ## 🚀 Featured Project
 
