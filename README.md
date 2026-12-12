@@ -58,7 +58,7 @@ Code: https://github.com/student-SouravPatra/SouravPatra-demo
 
 ## 📫 Connect
 
-Update this section with your LinkedIn, portfolio, email, and other social links.
+[LinkedIn](https://www.linkedin.com/in/souravpatra-aiml/) · [Portfolio](https://student-souravpatra.github.io/portfolio/) · [GitHub](https://github.com/student-SouravPatra) · [Personal email](mailto:patrasourav741@gmail.com) · [University email](mailto:sourav1.patra@stu.adamasuniversity.ac.in)
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&section=footer"/>
