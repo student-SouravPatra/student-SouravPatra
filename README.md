@@ -34,15 +34,13 @@ I’m a B.Tech Computer Science and Engineering student at Adamas University. My
 
 ## 🚀 Featured Project
 
-### SouravPatra-demo
+### AccessBridge
 
-![Repo](https://github-readme-stats.vercel.app/api/pin/?username=student-SouravPatra&repo=SouravPatra-demo&theme=nord)
+AccessBridge helps developers track accessibility bugs from the first report through a fix and a keyboard retest. Each issue keeps its original evidence and review history, even when a fix needs another pass.
 
-| Layer | Technology |
-|-------|------------|
-| Status | Learning Project |
+**Try it with your keyboard.** In the original catalog, focus **Search products** and press **Tab**. The cursor skips **Categories**. Repeat the test in the fixed version to reach the menu and open it with **Enter**. [Original demo](https://accessbridge-ym8m.onrender.com/demo.html?route=/catalog&version=original) · [Fixed demo](https://accessbridge-ym8m.onrender.com/demo.html?route=/catalog&version=fixed)
 
-Code: https://github.com/student-SouravPatra/SouravPatra-demo
+Built with React, Node.js, and Express, with optional MongoDB storage. [Explore the source code](https://github.com/student-SouravPatra/AccessBridge)
 
 ## 📊 GitHub Stats
 
