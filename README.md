@@ -62,13 +62,11 @@ Built with React, Node.js, and Express, with optional MongoDB storage. [Explore 
 
 ![GitHub contribution streak](https://streak-stats.demolab.com?user=student-SouravPatra&theme=nord)
 
-![GitHub profile trophies](https://github-profile-trophy.vercel.app/?username=student-SouravPatra&theme=nord&no-frame=true&no-bg=true)
-
-![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=student-SouravPatra&theme=nord)
+[View contribution activity on GitHub](https://github.com/student-SouravPatra#js-contribution-activity-description)
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=student-SouravPatra&color=7dd3fc" />
-<img src="https://img.shields.io/github/followers/student-SouravPatra?style=social" />
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=student-SouravPatra&color=7dd3fc" />
+<img alt="GitHub followers" src="https://img.shields.io/github/followers/student-SouravPatra?style=social" />
 </p>
 
 ## GitHub badge guide
@@ -91,9 +89,20 @@ A visual reference to the 11 badges in the [community guide](https://github.com/
 
 ### Badge tiers
 
-| Achievement | Bronze | Silver | Gold |
-| --- | --- | --- | --- |
-| Pull Shark | <img width='52' alt='Pull Shark bronze' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/pull-shark-bronze.png'> | <img width='52' alt='Pull Shark silver' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/pull-shark-silver.png'> | <img width='52' alt='Pull Shark gold' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/pull-shark-gold.png'> |
-| Galaxy Brain | <img width='52' alt='Galaxy Brain bronze' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/galaxy-brain-bronze.png'> | <img width='52' alt='Galaxy Brain silver' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/galaxy-brain-silver.png'> | <img width='52' alt='Galaxy Brain gold' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/galaxy-brain-gold.png'> |
-| Pair Extraordinaire | <img width='52' alt='Pair Extraordinaire bronze' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/pair-extraordinaire-bronze.png'> | <img width='52' alt='Pair Extraordinaire silver' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/pair-extraordinaire-silver.png'> | <img width='52' alt='Pair Extraordinaire gold' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/pair-extraordinaire-gold.png'> |
-| Starstruck | <img width='52' alt='Starstruck bronze' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/starstruck-bronze.png'> | <img width='52' alt='Starstruck silver' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/starstruck-silver.png'> | <img width='52' alt='Starstruck gold' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/starstruck-gold.png'> |
+Each row shows bronze, silver, and gold from left to right.
+
+**Pull Shark**
+
+<img width='52' alt='Pull Shark bronze' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/pull-shark-bronze.png'> <img width='52' alt='Pull Shark silver' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/pull-shark-silver.png'> <img width='52' alt='Pull Shark gold' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/pull-shark-gold.png'>
+
+**Galaxy Brain**
+
+<img width='52' alt='Galaxy Brain bronze' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/galaxy-brain-bronze.png'> <img width='52' alt='Galaxy Brain silver' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/galaxy-brain-silver.png'> <img width='52' alt='Galaxy Brain gold' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/galaxy-brain-gold.png'>
+
+**Pair Extraordinaire**
+
+<img width='52' alt='Pair Extraordinaire bronze' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/pair-extraordinaire-bronze.png'> <img width='52' alt='Pair Extraordinaire silver' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/pair-extraordinaire-silver.png'> <img width='52' alt='Pair Extraordinaire gold' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/pair-extraordinaire-gold.png'>
+
+**Starstruck**
+
+<img width='52' alt='Starstruck bronze' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/starstruck-bronze.png'> <img width='52' alt='Starstruck silver' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/starstruck-silver.png'> <img width='52' alt='Starstruck gold' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/starstruck-gold.png'>
