@@ -1,36 +1,46 @@
-# Hi there 👋 I'm Sourav Patra
+# Hi, I’m Sourav Patra 👋
 
-**B.Tech CSE student at Adamas University.** I helped build Carefolio, our group healthcare project for patient records and remote monitoring.
+## 💫 About Me
 
-**Web development:** Python · JavaScript · React · HTML · CSS
+I’m a B.Tech Computer Science and Engineering student at Adamas University. I helped build Carefolio, our group project for remote patient monitoring.
 
-## 📫 Connect
+- 🔭 **Working on** web applications and machine learning projects.
+- 🌱 **Learning** full-stack development, data structures and algorithms, and machine learning.
+- 🤝 **Open to** collaborating on open-source projects, especially web accessibility tools.
+- 💬 **Ask me about** building a keyboard navigation demo or connecting an ESP32 to a live dashboard.
+- 🧭 **Looking for guidance on** cloud computing and deploying machine learning projects.
+
+## 🌐 Socials
 
 [LinkedIn](https://www.linkedin.com/in/souravpatra-aiml/) · [Portfolio](https://student-souravpatra.github.io/portfolio/) · [GitHub](https://github.com/student-SouravPatra) · [Personal email](mailto:patrasourav741@gmail.com) · [University email](mailto:sourav1.patra@stu.adamasuniversity.ac.in)
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Sourav%20Patra&fontAlign=50&fontAlignY=40&animation=twinkling&desc=B.Tech%20CSE%20Student&descAlignY=60" />
-</p>
+## 💻 Tech Stack
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?lines=Computer+Science+Student;Learning+Web+Development;Learning+AI+and+Machine+Learning;Always+Building+and+Learning&center=true&width=700&height=45" />
-</p>
+**Languages**
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=student-SouravPatra&color=7dd3fc" />
-<img src="https://img.shields.io/github/followers/student-SouravPatra?style=social" />
-</p>
+![C](https://img.shields.io/badge/C-254C70?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-254C70?style=flat-square) ![Java](https://img.shields.io/badge/Java-254C70?style=flat-square) ![Python](https://img.shields.io/badge/Python-254C70?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-254C70?style=flat-square)
 
-## 👨‍💻 Who I Am
+**Web development**
 
-I’m a B.Tech Computer Science and Engineering student at Adamas University. My skills include:
+![HTML5](https://img.shields.io/badge/HTML5-23594D?style=flat-square) ![CSS3](https://img.shields.io/badge/CSS3-23594D?style=flat-square) ![React](https://img.shields.io/badge/React-23594D?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-23594D?style=flat-square) ![Express](https://img.shields.io/badge/Express-23594D?style=flat-square) ![Flask](https://img.shields.io/badge/Flask-23594D?style=flat-square) ![Bootstrap](https://img.shields.io/badge/Bootstrap-23594D?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-23594D?style=flat-square) ![NestJS](https://img.shields.io/badge/NestJS-23594D?style=flat-square) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-23594D?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-23594D?style=flat-square) ![Django](https://img.shields.io/badge/Django-23594D?style=flat-square) ![AngularJS](https://img.shields.io/badge/AngularJS-23594D?style=flat-square)
 
-- **Frontend** — HTML, CSS, JavaScript, React
-- **Backend** — Python, Flask, Node.js, Express
-- **Databases** — SQLite, MongoDB
-- **Embedded systems** — ESP32, Arduino, Blynk
-- **Development tools** — Git, GitHub, npm, esbuild
-- **Testing** — Python unittest, API testing, keyboard accessibility testing
+**Data and machine learning**
+
+![pandas](https://img.shields.io/badge/pandas-653E78?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-653E78?style=flat-square) ![Matplotlib](https://img.shields.io/badge/Matplotlib-653E78?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-653E78?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-653E78?style=flat-square) ![Anaconda](https://img.shields.io/badge/Anaconda-653E78?style=flat-square) ![NVIDIA](https://img.shields.io/badge/NVIDIA-653E78?style=flat-square)
+
+**Databases and cloud**
+
+![SQLite](https://img.shields.io/badge/SQLite-70422B?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-70422B?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-70422B?style=flat-square) ![Oracle](https://img.shields.io/badge/Oracle-70422B?style=flat-square) ![AWS](https://img.shields.io/badge/AWS-70422B?style=flat-square) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-70422B?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-70422B?style=flat-square)
+
+**Embedded systems**
+
+![ESP32](https://img.shields.io/badge/ESP32-305A6E?style=flat-square) ![Arduino](https://img.shields.io/badge/Arduino-305A6E?style=flat-square) ![Blynk](https://img.shields.io/badge/Blynk-305A6E?style=flat-square)
+
+**Tools and design**
+
+![Git](https://img.shields.io/badge/Git-4A466D?style=flat-square) ![GitHub](https://img.shields.io/badge/GitHub-4A466D?style=flat-square) ![npm](https://img.shields.io/badge/npm-4A466D?style=flat-square) ![esbuild](https://img.shields.io/badge/esbuild-4A466D?style=flat-square) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-4A466D?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-4A466D?style=flat-square) ![Postman](https://img.shields.io/badge/Postman-4A466D?style=flat-square) ![Canva](https://img.shields.io/badge/Canva-4A466D?style=flat-square) ![Figma](https://img.shields.io/badge/Figma-4A466D?style=flat-square) ![Notion](https://img.shields.io/badge/Notion-4A466D?style=flat-square)
+
+**Testing** — Python unittest, API testing, and keyboard accessibility testing.
 
 ## 🚀 Featured Project
 
@@ -55,6 +65,11 @@ Built with React, Node.js, and Express, with optional MongoDB storage. [Explore 
 ![GitHub profile trophies](https://github-profile-trophy.vercel.app/?username=student-SouravPatra&theme=nord&no-frame=true&no-bg=true)
 
 ![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=student-SouravPatra&theme=nord)
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=student-SouravPatra&color=7dd3fc" />
+<img src="https://img.shields.io/github/followers/student-SouravPatra?style=social" />
+</p>
 
 ## GitHub badge guide
 
