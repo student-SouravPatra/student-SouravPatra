@@ -42,7 +42,18 @@ I’m a B.Tech Computer Science and Engineering student at Adamas University. I 
 
 **Testing** — Python unittest, API testing, and keyboard accessibility testing.
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
+
+### 🔥 Coding-Streak-Tracker ⭐ Top 1% Software
+
+**Most advanced streak tracker for developers worldwide.** Log coding problems, maintain your streak, visualize progress with GitHub-style calendar heatmaps, and get AI-powered weekly insights. Built with 10 production-ready features: edit/delete, dark mode, CSV export, search/filter, WCAG 2.1 accessibility, and more.
+
+**Live Demo:** https://student-souravpatra.github.io/coding-streak-tracker/
+**Source:** https://github.com/student-SouravPatra/Coding-Streak-Tracker
+
+Built with HTML, CSS, JavaScript, and localStorage — no server, no account, fully accessible.
+
+---
 
 ### AccessBridge
 
