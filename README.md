@@ -44,6 +44,17 @@ I’m a B.Tech Computer Science and Engineering student at Adamas University. I 
 
 ## 🚀 Featured Projects
 
+### 📅 Campus Events Board ⭐ Top 1% Software
+
+**Professional-grade campus events board for students worldwide.** Log campus events by club and date, track RSVPs, share event links, and get AI-powered descriptions from just 5 words. Built with 10 production-ready features: add/edit/delete events, dark mode, CSV export, search/filter, WCAG 2.1 accessibility, and more.
+
+**Live Demo:** https://student-souravpatra.github.io/Campus-Events-Board/  
+**Source:** https://github.com/student-SouravPatra/Campus-Events-Board
+
+Built with HTML, CSS, JavaScript, and localStorage — no server, no account, fully accessible.
+
+---
+
 ### 📄 Resume-Reviewer ⭐ Top 1% Software
 
 **AI-powered resume reviewer for job seekers worldwide.** Paste your resume, get a score out of 10, match against job descriptions, and receive AI-powered improvement suggestions. Built with 10 production-ready features: section checking, scoring, dark mode, CSV export, search/filter, edit/delete CRUD, WCAG 2.1 accessibility, and FastAPI backend.
