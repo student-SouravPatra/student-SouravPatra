@@ -44,6 +44,17 @@ I’m a B.Tech Computer Science and Engineering student at Adamas University. I 
 
 ## 🚀 Featured Projects
 
+### 📄 Resume-Reviewer ⭐ Top 1% Software
+
+**AI-powered resume reviewer for job seekers worldwide.** Paste your resume, get a score out of 10, match against job descriptions, and receive AI-powered improvement suggestions. Built with 10 production-ready features: section checking, scoring, dark mode, CSV export, search/filter, edit/delete CRUD, WCAG 2.1 accessibility, and FastAPI backend.
+
+**Live Demo:** https://student-souravpatra.github.io/Resume-Reviewer/
+**Source:** https://github.com/student-SouravPatra/Resume-Reviewer
+
+Built with Python, FastAPI, HTML, CSS, JavaScript, and localStorage — no server needed for frontend, fully accessible.
+
+---
+
 ### 📚 Exam-Study-Planner ⭐ Top 1% Software
 
 **Professional-grade exam study planner for students worldwide.** Track exam subjects, manage study tasks, visualize progress with progress bars, get behind-schedule warnings, and convert syllabus to day-by-day study plans with AI. Built with 10 production-ready features: subject tracking, dark mode, CSV export, search/filter, edit/delete CRUD, WCAG 2.1 accessibility, and more.
