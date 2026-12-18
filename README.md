@@ -44,6 +44,17 @@ I’m a B.Tech Computer Science and Engineering student at Adamas University. I 
 
 ## 🚀 Featured Projects
 
+### 📝 Previous Year Paper Analyser ⭐ Top 1% Software
+
+**Professional-grade previous year paper analyser for students worldwide.** Track exam papers, extract topic frequencies, visualise progress with bar charts, get AI-powered study insights, and export reports — built with 10 production-ready features: paper management, dark mode, CSV export, search/filter, edit/delete CRUD, WCAG 2.1 accessibility, and more.
+
+**Live Demo:** https://student-souravpatra.github.io/Previous-Year-Paper-Analyser/  
+**Source:** https://github.com/student-SouravPatra/Previous-Year-Paper-Analyser
+
+Built with HTML, CSS, JavaScript, and localStorage — no server, no account, fully accessible.
+
+---
+
 ### 📅 Campus Events Board ⭐ Top 1% Software
 
 **Professional-grade campus events board for students worldwide.** Log campus events by club and date, track RSVPs, share event links, and get AI-powered descriptions from just 5 words. Built with 10 production-ready features: add/edit/delete events, dark mode, CSV export, search/filter, WCAG 2.1 accessibility, and more.
