@@ -44,6 +44,17 @@ I’m a B.Tech Computer Science and Engineering student at Adamas University. I 
 
 ## 🚀 Featured Projects
 
+### 📚 Exam-Study-Planner ⭐ Top 1% Software
+
+**Professional-grade exam study planner for students worldwide.** Track exam subjects, manage study tasks, visualize progress with progress bars, get behind-schedule warnings, and convert syllabus to day-by-day study plans with AI. Built with 10 production-ready features: subject tracking, dark mode, CSV export, search/filter, edit/delete CRUD, WCAG 2.1 accessibility, and more.
+
+**Live Demo:** https://student-souravpatra.github.io/Exam-Study-Planner/
+**Source:** https://github.com/student-SouravPatra/Exam-Study-Planner
+
+Built with HTML, CSS, JavaScript, and localStorage — no server, no account, fully accessible.
+
+---
+
 ### 🔥 Coding-Streak-Tracker ⭐ Top 1% Software
 
 **Most advanced streak tracker for developers worldwide.** Log coding problems, maintain your streak, visualize progress with GitHub-style calendar heatmaps, and get AI-powered weekly insights. Built with 10 production-ready features: edit/delete, dark mode, CSV export, search/filter, WCAG 2.1 accessibility, and more.
