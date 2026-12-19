@@ -1,163 +1,134 @@
-# Hi, I’m Sourav Patra 👋
+<div align="center">
 
-## 💫 About Me
+# Sourav Patra
 
-I’m a B.Tech Computer Science and Engineering student at Adamas University. I helped build Carefolio, our group project for remote patient monitoring.
+**B.Tech CSE (AI & ML) ? Adamas University**
 
-- 🔭 **Working on** web applications and machine learning projects.
-- 🌱 **Learning** full-stack development, data structures and algorithms, and machine learning.
-- 🤝 **Open to** collaborating on open-source projects, especially web accessibility tools.
-- 💬 **Ask me about** building a keyboard navigation demo or connecting an ESP32 to a live dashboard.
-- 🧭 **Looking for guidance on** cloud computing and deploying machine learning projects.
+Building full-stack web applications, applied machine learning workflows, and accessible software.
 
-## 🌐 Socials
+[Portfolio](https://souravpatra.vercel.app) ? [R?sum? (PDF)](https://student-souravpatra.github.io/portfolio/Sourav-Patra-Resume.pdf) ? [LinkedIn](https://www.linkedin.com/in/souravpatra-aiml/) ? [Email](mailto:sourav1.patra@stu.adamasuniversity.ac.in)
 
-[LinkedIn](https://www.linkedin.com/in/souravpatra-aiml/) · [Portfolio](https://student-souravpatra.github.io/portfolio/) · [GitHub](https://github.com/student-SouravPatra) · [Personal email](mailto:patrasourav741@gmail.com) · [University email](mailto:sourav1.patra@stu.adamasuniversity.ac.in)
-
-## 💻 Tech Stack
-
-**Languages**
-
-![C](https://img.shields.io/badge/C-254C70?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-254C70?style=flat-square) ![Java](https://img.shields.io/badge/Java-254C70?style=flat-square) ![Python](https://img.shields.io/badge/Python-254C70?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-254C70?style=flat-square)
-
-**Web development**
-
-![HTML5](https://img.shields.io/badge/HTML5-23594D?style=flat-square) ![CSS3](https://img.shields.io/badge/CSS3-23594D?style=flat-square) ![React](https://img.shields.io/badge/React-23594D?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-23594D?style=flat-square) ![Express](https://img.shields.io/badge/Express-23594D?style=flat-square) ![Flask](https://img.shields.io/badge/Flask-23594D?style=flat-square) ![Bootstrap](https://img.shields.io/badge/Bootstrap-23594D?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-23594D?style=flat-square) ![NestJS](https://img.shields.io/badge/NestJS-23594D?style=flat-square) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-23594D?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-23594D?style=flat-square) ![Django](https://img.shields.io/badge/Django-23594D?style=flat-square) ![AngularJS](https://img.shields.io/badge/AngularJS-23594D?style=flat-square)
-
-**Data and machine learning**
-
-![pandas](https://img.shields.io/badge/pandas-653E78?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-653E78?style=flat-square) ![Matplotlib](https://img.shields.io/badge/Matplotlib-653E78?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-653E78?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-653E78?style=flat-square) ![Anaconda](https://img.shields.io/badge/Anaconda-653E78?style=flat-square) ![NVIDIA](https://img.shields.io/badge/NVIDIA-653E78?style=flat-square)
-
-**Databases and cloud**
-
-![SQLite](https://img.shields.io/badge/SQLite-70422B?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-70422B?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-70422B?style=flat-square) ![Oracle](https://img.shields.io/badge/Oracle-70422B?style=flat-square) ![AWS](https://img.shields.io/badge/AWS-70422B?style=flat-square) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-70422B?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-70422B?style=flat-square)
-
-**Embedded systems**
-
-![ESP32](https://img.shields.io/badge/ESP32-305A6E?style=flat-square) ![Arduino](https://img.shields.io/badge/Arduino-305A6E?style=flat-square) ![Blynk](https://img.shields.io/badge/Blynk-305A6E?style=flat-square)
-
-**Tools and design**
-
-![Git](https://img.shields.io/badge/Git-4A466D?style=flat-square) ![GitHub](https://img.shields.io/badge/GitHub-4A466D?style=flat-square) ![npm](https://img.shields.io/badge/npm-4A466D?style=flat-square) ![esbuild](https://img.shields.io/badge/esbuild-4A466D?style=flat-square) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-4A466D?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-4A466D?style=flat-square) ![Postman](https://img.shields.io/badge/Postman-4A466D?style=flat-square) ![Canva](https://img.shields.io/badge/Canva-4A466D?style=flat-square) ![Figma](https://img.shields.io/badge/Figma-4A466D?style=flat-square) ![Notion](https://img.shields.io/badge/Notion-4A466D?style=flat-square)
-
-**Testing** — Python unittest, API testing, and keyboard accessibility testing.
-
-## 🚀 Featured Projects
-
-### 📝 Previous Year Paper Analyser ⭐ Top 1% Software
-
-**Professional-grade previous year paper analyser for students worldwide.** Track exam papers, extract topic frequencies, visualise progress with bar charts, get AI-powered study insights, and export reports — built with 10 production-ready features: paper management, dark mode, CSV export, search/filter, edit/delete CRUD, WCAG 2.1 accessibility, and more.
-
-**Live Demo:** https://student-souravpatra.github.io/Previous-Year-Paper-Analyser/  
-**Source:** https://github.com/student-SouravPatra/Previous-Year-Paper-Analyser
-
-Built with HTML, CSS, JavaScript, and localStorage — no server, no account, fully accessible.
+</div>
 
 ---
 
-### 📅 Campus Events Board ⭐ Top 1% Software
+## About Me
 
-**Professional-grade campus events board for students worldwide.** Log campus events by club and date, track RSVPs, share event links, and get AI-powered descriptions from just 5 words. Built with 10 production-ready features: add/edit/delete events, dark mode, CSV export, search/filter, WCAG 2.1 accessibility, and more.
+I am a Computer Science and Engineering undergraduate specializing in Artificial Intelligence and Machine Learning at **Adamas University** (School of Engineering and Technology).
 
-**Live Demo:** https://student-souravpatra.github.io/Campus-Events-Board/  
-**Source:** https://github.com/student-SouravPatra/Campus-Events-Board
-
-Built with HTML, CSS, JavaScript, and localStorage — no server, no account, fully accessible.
-
----
-
-### 📄 Resume-Reviewer ⭐ Top 1% Software
-
-**AI-powered resume reviewer for job seekers worldwide.** Paste your resume, get a score out of 10, match against job descriptions, and receive AI-powered improvement suggestions. Built with 10 production-ready features: section checking, scoring, dark mode, CSV export, search/filter, edit/delete CRUD, WCAG 2.1 accessibility, and FastAPI backend.
-
-**Live Demo:** https://student-souravpatra.github.io/Resume-Reviewer/
-**Source:** https://github.com/student-SouravPatra/Resume-Reviewer
-
-Built with Python, FastAPI, HTML, CSS, JavaScript, and localStorage — no server needed for frontend, fully accessible.
+- **Applied ML:** Completed machine learning internship tasks at **Future Interns** covering retail sales forecasting and NLP-based support ticket classification.
+- **Full-Stack & Mobile:** Built projects spanning Next.js/TypeScript, React, Node.js/Express, FastAPI, Flutter, MongoDB, and SQLite.
+- **Collaborative Engineering:** Contributed to **Carefolio** (group healthcare monitoring project), **VidyaAI** (Smart India Hackathon 2024 prototype), and **ESP32 Energy Monitor** (hardware/IoT prototype).
+- **Focus Areas:** Web accessibility, clean software architecture, and practical machine learning deployment.
 
 ---
 
-### 📚 Exam-Study-Planner ⭐ Top 1% Software
+## Technical Skills
 
-**Professional-grade exam study planner for students worldwide.** Track exam subjects, manage study tasks, visualize progress with progress bars, get behind-schedule warnings, and convert syllabus to day-by-day study plans with AI. Built with 10 production-ready features: subject tracking, dark mode, CSV export, search/filter, edit/delete CRUD, WCAG 2.1 accessibility, and more.
+### Programming Languages
+![Python](https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=3776AB)
+![JavaScript](https://img.shields.io/badge/JavaScript-24292f?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-24292f?style=flat-square&logo=typescript&logoColor=3178C6)
+![C](https://img.shields.io/badge/C-24292f?style=flat-square&logo=c&logoColor=A8B9CC)
+![C++](https://img.shields.io/badge/C%2B%2B-24292f?style=flat-square&logo=cplusplus&logoColor=00599C)
+![Dart](https://img.shields.io/badge/Dart-24292f?style=flat-square&logo=dart&logoColor=0175C2)
+![SQL](https://img.shields.io/badge/SQL-24292f?style=flat-square)
 
-**Live Demo:** https://student-souravpatra.github.io/Exam-Study-Planner/
-**Source:** https://github.com/student-SouravPatra/Exam-Study-Planner
+### Frontend Development
+![HTML5](https://img.shields.io/badge/HTML5-24292f?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-24292f?style=flat-square&logo=css&logoColor=1572B6)
+![React](https://img.shields.io/badge/React-24292f?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-24292f?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-24292f?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![Flutter](https://img.shields.io/badge/Flutter-24292f?style=flat-square&logo=flutter&logoColor=02569B)
+![Three.js](https://img.shields.io/badge/Three.js-24292f?style=flat-square&logo=threedotjs&logoColor=FFFFFF)
 
-Built with HTML, CSS, JavaScript, and localStorage — no server, no account, fully accessible.
+### Backend Development
+![Node.js](https://img.shields.io/badge/Node.js-24292f?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
+![Express](https://img.shields.io/badge/Express-24292f?style=flat-square&logo=express&logoColor=FFFFFF)
+![FastAPI](https://img.shields.io/badge/FastAPI-24292f?style=flat-square&logo=fastapi&logoColor=009688)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-24292f?style=flat-square&logo=sqlalchemy&logoColor=D71F00)
+![Pydantic](https://img.shields.io/badge/Pydantic-24292f?style=flat-square&logo=pydantic&logoColor=E92063)
+
+### Databases
+![MongoDB](https://img.shields.io/badge/MongoDB-24292f?style=flat-square&logo=mongodb&logoColor=47A248)
+![SQLite](https://img.shields.io/badge/SQLite-24292f?style=flat-square&logo=sqlite&logoColor=44A5E5)
+
+### Artificial Intelligence and Machine Learning
+![scikit-learn](https://img.shields.io/badge/scikit--learn-24292f?style=flat-square&logo=scikitlearn&logoColor=F7931E)
+![pandas](https://img.shields.io/badge/pandas-24292f?style=flat-square&logo=pandas&logoColor=8B949E)
+![NumPy](https://img.shields.io/badge/NumPy-24292f?style=flat-square&logo=numpy&logoColor=4DABCF)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-24292f?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter-24292f?style=flat-square&logo=jupyter&logoColor=F37626)
+
+### Developer Tools
+![Git](https://img.shields.io/badge/Git-24292f?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=github&logoColor=FFFFFF)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-24292f?style=flat-square&logo=githubactions&logoColor=2088FF)
+![npm](https://img.shields.io/badge/npm-24292f?style=flat-square&logo=npm&logoColor=CB3837)
+![ESLint](https://img.shields.io/badge/ESLint-24292f?style=flat-square&logo=eslint&logoColor=4B32C3)
+![Prettier](https://img.shields.io/badge/Prettier-24292f?style=flat-square&logo=prettier&logoColor=F7B93E)
+![Playwright](https://img.shields.io/badge/Playwright-24292f?style=flat-square)
+![Vercel](https://img.shields.io/badge/Vercel-24292f?style=flat-square&logo=vercel&logoColor=FFFFFF)
+![Render](https://img.shields.io/badge/Render-24292f?style=flat-square&logo=render&logoColor=46E3B7)
+![ESP32](https://img.shields.io/badge/ESP32-24292f?style=flat-square&logo=espressif&logoColor=E7352C)
+![Arduino](https://img.shields.io/badge/Arduino-24292f?style=flat-square&logo=arduino&logoColor=00979D)
 
 ---
 
-### 🔥 Coding-Streak-Tracker ⭐ Top 1% Software
+## Featured Projects
 
-**Most advanced streak tracker for developers worldwide.** Log coding problems, maintain your streak, visualize progress with GitHub-style calendar heatmaps, and get AI-powered weekly insights. Built with 10 production-ready features: edit/delete, dark mode, CSV export, search/filter, WCAG 2.1 accessibility, and more.
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[animated-portfolio](https://github.com/student-SouravPatra/animated-portfolio)** | Interactive developer portfolio featuring responsive motion, 3D visuals, CI checks, and structured project documentation. | TypeScript, Next.js, React, Three.js, GSAP, Tailwind CSS | [Live Site](https://souravpatra.vercel.app) ? [Source](https://github.com/student-SouravPatra/animated-portfolio) |
+| **[VidyaAI](https://github.com/student-SouravPatra/VidyaAI)** | Adaptive learning prototype built for Smart India Hackathon 2024 with a student quiz app, teacher dashboard, and mastery-tracking API. | Dart/Flutter, React, FastAPI, SQLAlchemy, SQLite | [Source](https://github.com/student-SouravPatra/VidyaAI) |
+| **[AccessBridge](https://github.com/student-SouravPatra/AccessBridge)** | Full-stack accessibility issue tracker that records findings, compares fixes, and verifies keyboard navigation with an evidence timeline. | React, Node.js, Express, MongoDB, esbuild | [Live Demo](https://accessbridge-ym8m.onrender.com) ? [Source](https://github.com/student-SouravPatra/AccessBridge) |
+| **[esp32-energy-monitor](https://github.com/student-SouravPatra/esp32-energy-monitor)** | Hardware/IoT bench prototype comparing fixed vs measured AC voltage sensing with ACS712 current measurement, I2C LCD output, and optional Blynk telemetry. | C/C++, ESP32, Arduino, ACS712, ZMPT101B, Blynk | [Source](https://github.com/student-SouravPatra/esp32-energy-monitor) |
+| **[FUTURE_ML_02](https://github.com/student-SouravPatra/FUTURE_ML_02)** | NLP support ticket classification system built during the Future Interns ML internship using text cleaning, TF-IDF features, and Logistic Regression. | Python, pandas, NumPy, Matplotlib, scikit-learn, Jupyter | [Source](https://github.com/student-SouravPatra/FUTURE_ML_02) |
+| **[FUTURE_ML_01](https://github.com/student-SouravPatra/FUTURE_ML_01)** | Six-month retail sales and demand forecasting workflow built on 9,994 Superstore records for the Future Interns ML internship. | Python, pandas, NumPy, Matplotlib, scikit-learn, Jupyter | [Source](https://github.com/student-SouravPatra/FUTURE_ML_01) |
 
-**Live Demo:** https://student-souravpatra.github.io/coding-streak-tracker/
-**Source:** https://github.com/student-SouravPatra/Coding-Streak-Tracker
-
-Built with HTML, CSS, JavaScript, and localStorage — no server, no account, fully accessible.
+*Note: AccessBridge is hosted on Render's free tier and may take a few seconds to wake on first load. An earlier static portfolio with a downloadable r?sum? is available at [student-souravpatra.github.io/portfolio](https://student-souravpatra.github.io/portfolio/).*
 
 ---
 
-### AccessBridge
+## Currently Learning
 
-AccessBridge helps developers track accessibility bugs from the first report through a fix and a keyboard retest. Each issue keeps its original evidence and review history, even when a fix needs another pass.
+- **Core CS & GATE CSE 2027:** Data Structures & Algorithms, Operating Systems, DBMS, Computer Networks, and Discrete Mathematics.
+- **Applied ML & NLP:** Model evaluation, statistical foundations, and deploying machine learning services cleanly.
+- **Generative AI & Agentic Systems:** LLM workflows, structured outputs, and tool-use patterns.
+- **Database Engineering:** Relational modeling with MySQL/PostgreSQL alongside NoSQL and caching architectures.
 
-**Try it with your keyboard.** In the original catalog, focus **Search products** and press **Tab**. The cursor skips **Categories**. Repeat the test in the fixed version to reach the menu and open it with **Enter**. [Original demo](https://accessbridge-ym8m.onrender.com/demo.html?route=/catalog&version=original) · [Fixed demo](https://accessbridge-ym8m.onrender.com/demo.html?route=/catalog&version=fixed)
+---
 
-Built with React, Node.js, and Express, with optional MongoDB storage. [Explore the source code](https://github.com/student-SouravPatra/AccessBridge)
+## GitHub Statistics
 
-## 📊 GitHub Stats
+<div align="center">
 
-[Browse public repositories](https://github.com/student-SouravPatra?tab=repositories) · [Explore merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Astudent-SouravPatra)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=student-SouravPatra&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=student-SouravPatra&show_icons=true&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=656d76&icon_color=0969da" />
+  <img height="165" alt="GitHub statistics for student-SouravPatra" src="https://github-readme-stats.vercel.app/api?username=student-SouravPatra&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=student-SouravPatra&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=student-SouravPatra&layout=compact&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=656d76" />
+  <img height="165" alt="Most-used languages for student-SouravPatra" src="https://github-readme-stats.vercel.app/api/top-langs/?username=student-SouravPatra&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" />
+</picture>
 
-![GitHub contribution statistics](https://github-readme-stats.vercel.app/api?username=student-SouravPatra&show_icons=true&theme=nord)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=student-SouravPatra&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=e6edf3&sideLabels=8b949e&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=student-SouravPatra&hide_border=true&background=ffffff&ring=0969da&fire=0969da&currStreakLabel=1f2328&sideLabels=656d76&dates=656d76&currStreakNum=1f2328&sideNums=1f2328" />
+  <img height="165" alt="GitHub contribution streak for student-SouravPatra" src="https://streak-stats.demolab.com?user=student-SouravPatra&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=e6edf3&sideLabels=8b949e&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3" />
+</picture>
 
-![Most-used languages across public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=student-SouravPatra&layout=compact&theme=nord)
+</div>
 
-![GitHub contribution streak](https://streak-stats.demolab.com?user=student-SouravPatra&theme=nord)
+---
 
-[View contribution activity on GitHub](https://github.com/student-SouravPatra#js-contribution-activity-description)
+## Contact
 
-<p align="center">
-<img alt="Profile views" src="https://komarev.com/ghpvc/?username=student-SouravPatra&color=7dd3fc" />
-<img alt="GitHub followers" src="https://img.shields.io/github/followers/student-SouravPatra?style=social" />
-</p>
-
-## GitHub badge guide
-
-A visual reference to the 11 badges in the [community guide](https://github.com/tripti-gupta700/github-badges). GitHub lists my earned badges under [Achievements](https://github.com/student-SouravPatra?tab=achievements).
-
-| Badge | Name | Guide category |
-| --- | --- | --- |
-| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/quickdraw-default.png'> | Quickdraw | Earnable |
-| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/public-sponsor-default.png'> | Public Sponsor | Earnable |
-| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/pull-shark-default.png'> | Pull Shark | Earnable |
-| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/yolo-default.png'> | YOLO | Earnable |
-| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/galaxy-brain-default.png'> | Galaxy Brain | Earnable |
-| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/pair-extraordinaire-default.png'> | Pair Extraordinaire | Earnable |
-| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/starstruck-default.png'> | Starstruck | Earnable |
-| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/heart-on-your-sleeve-default.png'> | Heart On Your Sleeve | Listed in testing |
-| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/open-sourcerer-default.png'> | Open Sourcerer | Listed in testing |
-| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/arctic-code-vault-contributor-default.png'> | Arctic Code Vault Contributor | Historical award |
-| <img width='44' alt='' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/mars-2020-contributor-default.png'> | Mars 2020 Contributor | Historical award |
-
-### Badge tiers
-
-Each row shows bronze, silver, and gold from left to right.
-
-**Pull Shark**
-
-<img width='52' alt='Pull Shark bronze' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/pull-shark-bronze.png'> <img width='52' alt='Pull Shark silver' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/pull-shark-silver.png'> <img width='52' alt='Pull Shark gold' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/pull-shark-gold.png'>
-
-**Galaxy Brain**
-
-<img width='52' alt='Galaxy Brain bronze' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/galaxy-brain-bronze.png'> <img width='52' alt='Galaxy Brain silver' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/galaxy-brain-silver.png'> <img width='52' alt='Galaxy Brain gold' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/galaxy-brain-gold.png'>
-
-**Pair Extraordinaire**
-
-<img width='52' alt='Pair Extraordinaire bronze' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/pair-extraordinaire-bronze.png'> <img width='52' alt='Pair Extraordinaire silver' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/pair-extraordinaire-silver.png'> <img width='52' alt='Pair Extraordinaire gold' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/pair-extraordinaire-gold.png'>
-
-**Starstruck**
-
-<img width='52' alt='Starstruck bronze' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/starstruck-bronze.png'> <img width='52' alt='Starstruck silver' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/starstruck-silver.png'> <img width='52' alt='Starstruck gold' src='https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/549ba7291ccb68efcff5daf8af8c2c0ac6817b6f/images/tiers/starstruck-gold.png'>
+- **LinkedIn:** [linkedin.com/in/souravpatra-aiml](https://www.linkedin.com/in/souravpatra-aiml/)
+- **Portfolio:** [souravpatra.vercel.app](https://souravpatra.vercel.app)
+- **R?sum?:** [Sourav-Patra-Resume.pdf](https://student-souravpatra.github.io/portfolio/Sourav-Patra-Resume.pdf)
+- **GitHub:** [github.com/student-SouravPatra](https://github.com/student-SouravPatra)
+- **Email:** [sourav1.patra@stu.adamasuniversity.ac.in](mailto:sourav1.patra@stu.adamasuniversity.ac.in)
