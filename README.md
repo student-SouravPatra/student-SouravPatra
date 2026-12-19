@@ -44,7 +44,7 @@ I’m a B.Tech Computer Science and Engineering student at Adamas University. I 
 
 ## 🚀 Featured Projects
 
-### 📝 Previous Year Paper Analyser ⭐ Top 1% Software
+### 📝 Previous Year Paper Analyser
 
 **Professional-grade previous year paper analyser for students worldwide.** Track exam papers, extract topic frequencies, visualise progress with bar charts, get AI-powered study insights, and export reports — built with 10 production-ready features: paper management, dark mode, CSV export, search/filter, edit/delete CRUD, WCAG 2.1 accessibility, and more.
 
@@ -55,7 +55,7 @@ Built with HTML, CSS, JavaScript, and localStorage — no server, no account, fu
 
 ---
 
-### 📅 Campus Events Board ⭐ Top 1% Software
+### 📅 Campus Events Board
 
 **Professional-grade campus events board for students worldwide.** Log campus events by club and date, track RSVPs, share event links, and get AI-powered descriptions from just 5 words. Built with 10 production-ready features: add/edit/delete events, dark mode, CSV export, search/filter, WCAG 2.1 accessibility, and more.
 
@@ -66,7 +66,7 @@ Built with HTML, CSS, JavaScript, and localStorage — no server, no account, fu
 
 ---
 
-### 📄 Resume-Reviewer ⭐ Top 1% Software
+### 📄 Resume-Reviewer
 
 **AI-powered resume reviewer for job seekers worldwide.** Paste your resume, get a score out of 10, match against job descriptions, and receive AI-powered improvement suggestions. Built with 10 production-ready features: section checking, scoring, dark mode, CSV export, search/filter, edit/delete CRUD, WCAG 2.1 accessibility, and FastAPI backend.
 
@@ -77,7 +77,7 @@ Built with Python, FastAPI, HTML, CSS, JavaScript, and localStorage — no serve
 
 ---
 
-### 📚 Exam-Study-Planner ⭐ Top 1% Software
+### 📚 Exam-Study-Planner
 
 **Professional-grade exam study planner for students worldwide.** Track exam subjects, manage study tasks, visualize progress with progress bars, get behind-schedule warnings, and convert syllabus to day-by-day study plans with AI. Built with 10 production-ready features: subject tracking, dark mode, CSV export, search/filter, edit/delete CRUD, WCAG 2.1 accessibility, and more.
 
@@ -88,7 +88,7 @@ Built with HTML, CSS, JavaScript, and localStorage — no server, no account, fu
 
 ---
 
-### 🔥 Coding-Streak-Tracker ⭐ Top 1% Software
+### 🔥 Coding-Streak-Tracker
 
 **Most advanced streak tracker for developers worldwide.** Log coding problems, maintain your streak, visualize progress with GitHub-style calendar heatmaps, and get AI-powered weekly insights. Built with 10 production-ready features: edit/delete, dark mode, CSV export, search/filter, WCAG 2.1 accessibility, and more.
 
