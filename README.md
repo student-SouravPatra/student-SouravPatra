@@ -44,68 +44,129 @@ I’m a B.Tech Computer Science and Engineering student at Adamas University. I 
 
 ## 🚀 Featured Projects
 
-### 📝 Previous Year Paper Analyser
+<details open>
+<summary><strong>Previous Year Paper Analyser</strong></summary>
 
-**Professional-grade previous year paper analyser for students worldwide.** Track exam papers, extract topic frequencies, visualise progress with bar charts, get AI-powered study insights, and export reports — built with 10 production-ready features: paper management, dark mode, CSV export, search/filter, edit/delete CRUD, WCAG 2.1 accessibility, and more.
+<br>
 
-**Live Demo:** https://student-souravpatra.github.io/Previous-Year-Paper-Analyser/  
-**Source:** https://github.com/student-SouravPatra/Previous-Year-Paper-Analyser
+A client-side web application that helps students organize past exam papers, extract recurring topics, and visualize topic frequency trends. It replaces manual syllabus cross-checking with structured filtering, charts, and exportable study summaries.
 
-Built with HTML, CSS, JavaScript, and localStorage — no server, no account, fully accessible.
+| Category | Details |
+|----------|---------|
+| **Stack** | HTML5, CSS3, JavaScript, localStorage |
+| **Features** | Paper CRUD management, keyword topic extraction, topic frequency bar chart, search and filter, CSV export, light/dark theme |
+| **My Role** | Sole developer; designed and built the UI, client-side topic extraction logic, chart rendering, and local storage persistence |
+| **Focus** | Educational technology and exam topic frequency analysis |
+| **Deployment** | GitHub Pages |
+| **Live Demo** | [View Live Demo](https://student-souravpatra.github.io/Previous-Year-Paper-Analyser/) |
+| **Source Code** | [View Repository](https://github.com/student-SouravPatra/Previous-Year-Paper-Analyser) |
 
----
+</details>
 
-### 📅 Campus Events Board
+<br>
 
-**Professional-grade campus events board for students worldwide.** Log campus events by club and date, track RSVPs, share event links, and get AI-powered descriptions from just 5 words. Built with 10 production-ready features: add/edit/delete events, dark mode, CSV export, search/filter, WCAG 2.1 accessibility, and more.
+<details>
+<summary><strong>Campus Events Board</strong></summary>
 
-**Live Demo:** https://student-souravpatra.github.io/Campus-Events-Board/  
-**Source:** https://github.com/student-SouravPatra/Campus-Events-Board
+<br>
 
-Built with HTML, CSS, JavaScript, and localStorage — no server, no account, fully accessible.
+A campus event directory that centralizes club activities, dates, and RSVP tracking in one browser-based board. It streamlines discovering upcoming campus events with structured filtering, shareable event modals, and quick description expansion.
 
----
+| Category | Details |
+|----------|---------|
+| **Stack** | HTML5, CSS3, JavaScript, localStorage |
+| **Features** | Event CRUD management, club and date filtering, RSVP tracking, share modal, seed-word description helper, light/dark theme |
+| **My Role** | Sole developer; implemented the event board interface, search/filter state, modal workflows, and local persistence |
+| **Focus** | Campus community discovery and event organization |
+| **Deployment** | GitHub Pages |
+| **Live Demo** | [View Live Demo](https://student-souravpatra.github.io/Campus-Events-Board/) |
+| **Source Code** | [View Repository](https://github.com/student-SouravPatra/Campus-Events-Board) |
 
-### 📄 Resume-Reviewer
+</details>
 
-**AI-powered resume reviewer for job seekers worldwide.** Paste your resume, get a score out of 10, match against job descriptions, and receive AI-powered improvement suggestions. Built with 10 production-ready features: section checking, scoring, dark mode, CSV export, search/filter, edit/delete CRUD, WCAG 2.1 accessibility, and FastAPI backend.
+<br>
 
-**Live Demo:** https://student-souravpatra.github.io/Resume-Reviewer/
-**Source:** https://github.com/student-SouravPatra/Resume-Reviewer
+<details>
+<summary><strong>Resume-Reviewer</strong></summary>
 
-Built with Python, FastAPI, HTML, CSS, JavaScript, and localStorage — no server needed for frontend, fully accessible.
+<br>
 
----
+A full-stack resume analysis tool with a FastAPI backend and a responsive web frontend that evaluates resume content against job descriptions. It generates a score out of 10, highlights missing sections or keywords, and supports exporting structured feedback.
 
-### 📚 Exam-Study-Planner
+| Category | Details |
+|----------|---------|
+| **Stack** | Python, FastAPI, Pydantic, HTML5, CSS3, JavaScript, localStorage |
+| **Features** | Resume scoring (`/analyze`), job-description keyword matching, report export (`/export`), client-side validation, light/dark theme |
+| **My Role** | Sole developer; built the FastAPI/Pydantic analysis API and connected the frontend scoring and export workflows |
+| **Focus** | Automated resume evaluation and job-description alignment |
+| **Deployment** | GitHub Pages (frontend) |
+| **Live Demo** | [View Live Demo](https://student-souravpatra.github.io/Resume-Reviewer/) |
+| **Source Code** | [View Repository](https://github.com/student-SouravPatra/Resume-Reviewer) |
 
-**Professional-grade exam study planner for students worldwide.** Track exam subjects, manage study tasks, visualize progress with progress bars, get behind-schedule warnings, and convert syllabus to day-by-day study plans with AI. Built with 10 production-ready features: subject tracking, dark mode, CSV export, search/filter, edit/delete CRUD, WCAG 2.1 accessibility, and more.
+</details>
 
-**Live Demo:** https://student-souravpatra.github.io/Exam-Study-Planner/
-**Source:** https://github.com/student-SouravPatra/Exam-Study-Planner
+<br>
 
-Built with HTML, CSS, JavaScript, and localStorage — no server, no account, fully accessible.
+<details>
+<summary><strong>Exam-Study-Planner</strong></summary>
 
----
+<br>
 
-### 🔥 Coding-Streak-Tracker
+A browser-based study planner for tracking exam subjects, managing daily preparation tasks, and monitoring completion progress. It helps students spot behind-schedule subjects early and organize syllabus topics into day-by-day plans.
 
-**Most advanced streak tracker for developers worldwide.** Log coding problems, maintain your streak, visualize progress with GitHub-style calendar heatmaps, and get AI-powered weekly insights. Built with 10 production-ready features: edit/delete, dark mode, CSV export, search/filter, WCAG 2.1 accessibility, and more.
+| Category | Details |
+|----------|---------|
+| **Stack** | HTML5, CSS3, JavaScript, localStorage |
+| **Features** | Subject and task CRUD, progress bars, behind-schedule alerts, syllabus-to-schedule planner, confirmation modals, light/dark theme |
+| **My Role** | Sole developer; built the planner UI, progress calculation logic, modal interactions, and local storage persistence |
+| **Focus** | Academic time management and structured exam preparation |
+| **Deployment** | GitHub Pages |
+| **Live Demo** | [View Live Demo](https://student-souravpatra.github.io/Exam-Study-Planner/) |
+| **Source Code** | [View Repository](https://github.com/student-SouravPatra/Exam-Study-Planner) |
 
-**Live Demo:** https://student-souravpatra.github.io/coding-streak-tracker/
-**Source:** https://github.com/student-SouravPatra/Coding-Streak-Tracker
+</details>
 
-Built with HTML, CSS, JavaScript, and localStorage — no server, no account, fully accessible.
+<br>
 
----
+<details>
+<summary><strong>Coding-Streak-Tracker</strong></summary>
 
-### AccessBridge
+<br>
 
-AccessBridge helps developers track accessibility bugs from the first report through a fix and a keyboard retest. Each issue keeps its original evidence and review history, even when a fix needs another pass.
+A developer habit tracker for logging solved coding problems, maintaining daily streaks, and reviewing activity over time. It visualizes practice consistency with a calendar heatmap and summarizes weekly problem-solving activity.
 
-**Try it with your keyboard.** In the original catalog, focus **Search products** and press **Tab**. The cursor skips **Categories**. Repeat the test in the fixed version to reach the menu and open it with **Enter**. [Original demo](https://accessbridge-ym8m.onrender.com/demo.html?route=/catalog&version=original) · [Fixed demo](https://accessbridge-ym8m.onrender.com/demo.html?route=/catalog&version=fixed)
+| Category | Details |
+|----------|---------|
+| **Stack** | HTML5, CSS3, JavaScript, localStorage |
+| **Features** | Problem logging with URL validation, edit/delete modals, activity calendar heatmap, weekly review summary, light/dark theme |
+| **My Role** | Sole developer; implemented problem logging, calendar heatmap rendering, validation helpers, and local persistence |
+| **Focus** | Consistent coding practice and progress visualization |
+| **Deployment** | GitHub Pages |
+| **Live Demo** | [View Live Demo](https://student-souravpatra.github.io/Coding-Streak-Tracker/) |
+| **Source Code** | [View Repository](https://github.com/student-SouravPatra/Coding-Streak-Tracker) |
 
-Built with React, Node.js, and Express, with optional MongoDB storage. [Explore the source code](https://github.com/student-SouravPatra/AccessBridge)
+</details>
+
+<br>
+
+<details>
+<summary><strong>AccessBridge</strong></summary>
+
+<br>
+
+A full-stack accessibility issue tracker built to follow keyboard and UI defects from initial report through developer fix and keyboard retest. Each issue preserves its original evidence and activity timeline even when a fix fails review or is reopened.
+
+| Category | Details |
+|----------|---------|
+| **Stack** | React, Node.js, Express, MongoDB, esbuild |
+| **Features** | Issue reporting (`POST /api/issues`), workflow transitions (`PATCH /api/issues/:id`), evidence timeline, original vs. fixed keyboard catalog demos |
+| **My Role** | Sole developer; built the React frontend, Express REST API, MongoDB storage support, Render deployment config, and workflow tests |
+| **Focus** | Web accessibility (a11y) issue tracking and keyboard navigation verification |
+| **Deployment** | Render |
+| **Live Demo** | [View Live Demo](https://accessbridge-ym8m.onrender.com) |
+| **Source Code** | [View Repository](https://github.com/student-SouravPatra/AccessBridge) |
+
+</details>
 
 ## 📊 GitHub Stats
 
